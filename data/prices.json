@@ -1,38 +1,38 @@
 {
-  "lastUpdated": "2026-12-09T02:14:43.657Z",
+  "lastUpdated": "2026-12-10T06:31:14.738Z",
   "source": "Yahoo Finance chart API (unofficial, fetched server-side in GitHub Actions)",
   "fx": {
-    "SEKNOK": 0.9526,
-    "DKKNOK": 1.4321
+    "SEKNOK": 0.9514,
+    "DKKNOK": 1.4308
   },
   "quotes": {
     "NOD.OL": {
-      "price": 182.5,
-      "previousClose": 180.9
+      "price": 181.5,
+      "previousClose": 182.5
     },
     "EVO.ST": {
-      "price": 893,
-      "previousClose": 877.6
+      "price": 890.6,
+      "previousClose": 893
     },
     "NOVO-B.CO": {
-      "price": 282.75,
-      "previousClose": 286.2
+      "price": 281.8,
+      "previousClose": 282.75
     },
     "INVE-B.ST": {
-      "price": 419.55,
-      "previousClose": 418.05
+      "price": 419.35,
+      "previousClose": 419.55
     },
     "DNB.OL": {
-      "price": 329.1,
-      "previousClose": 326.5
+      "price": 329,
+      "previousClose": 329.1
     },
     "EQNR.OL": {
-      "price": 394.7,
-      "previousClose": 390.7
+      "price": 390,
+      "previousClose": 394.7
     },
     "OSEBX.OL": {
-      "price": 2142.77,
-      "previousClose": 2127.27
+      "price": 2152.1499,
+      "previousClose": 2139.99
     }
   }
 }
