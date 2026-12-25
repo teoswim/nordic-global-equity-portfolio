@@ -1,9 +1,9 @@
 {
-  "lastUpdated": "2026-12-24T21:46:18.141Z",
+  "lastUpdated": "2026-12-25T21:47:29.191Z",
   "source": "Yahoo Finance chart API (unofficial, fetched server-side in GitHub Actions)",
   "fx": {
-    "SEKNOK": 0.9475,
-    "DKKNOK": 1.4226
+    "SEKNOK": 0.9467,
+    "DKKNOK": 1.4228
   },
   "quotes": {
     "NOD.OL": {
